@@ -27,6 +27,7 @@ lein repl
 ```
 The apply all updates (safe, as changes are idempotent):
 ```clojure
+(require '[cognitect.transcriptor :as xr])
 (doseq [rf (xr/repl-files "resources/schema/updates")] (xr/run rf))
 ```
 
