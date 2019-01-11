@@ -8,9 +8,6 @@ Below is a synopsis of each file and its purpose.
 ### definitions.edn
 Main schema attributes, relations.
 
-### tx-fns.edn <sup>1</sup>
-Transaction functions 
-
 ### seed-data.edn
 Collection of constants, enumerations that could be considered "Data" or "catalogue" (e.g biotype enumerations)
 
@@ -32,5 +29,3 @@ The apply all updates (safe, as changes are idempotent):
 ```
 
 [1]:https://github.com/cognitect-labs/transcriptor/blob/master/README.md
-
- <sup>1</sup>: These should be [replaced](#52) by classpath functions in the future.
